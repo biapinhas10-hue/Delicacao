@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DelíCacao | Atelier de Chocolates Artesanais</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="browser">
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="browser-bar">
+
+        <div class="browser-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="browser-title">
+            DelíCacao — Atelier de Chocolates
+        </div>
+
+    </div>
+
+
+    <div class="site">
+
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="header">
+
+            <a href="#inicio" class="logo">
+
+                <span class="logo-symbol">
+                    ✦
+                </span>
+
+                <span>
+                    DelíCacao
+                </span>
+
+            </a>
+
+
+            <nav class="nav">
+
+                <a href="#sobre">
+                    Sobre nós
+                </a>
+
+                <a href="#processo">
+                    Nosso processo
+                </a>
+
+                <a href="#cardapio">
+                    Cardápio
+                </a>
+
+                <a href="#diferenciais">
+                    Diferenciais
+                </a>
+
+                <a href="#redes">
+                    Redes sociais
+                </a>
+
+            </nav>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="cart-button"
+                    onclick="openCart()"
+                    aria-label="Abrir carrinho"
+                >
+
+                    <i data-lucide="shopping-cart"></i>
+
+                    <span id="cart-count">
+                        0
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="user-button"
+                    id="loginButton"
+                    onclick="openLogin()"
+                    aria-label="Minha conta"
+                >
+
+                    <i data-lucide="circle-user-round"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <main>
+
+            <section
+                class="hero"
+                id="inicio"
+            >
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        ATELIER DE CHOCOLATES ARTESANAIS
+                    </p>
+
+                    <h1>
+
+                        Uma experiência
+
+                        <em>
+                            irresistivelmente
+                        </em>
+
+                        doce.
+
+                    </h1>
+
+
+                    <p class="hero-text">
+
+                        Do grão à sua mesa, cada detalhe é preparado
+                        com carinho para transformar momentos simples
+                        em lembranças especiais.
+
+                    </p>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#cardapio"
+                            class="btn btn-light"
+                        >
+                            Conheça nosso cardápio
+                        </a>
+
+
+                        <a
+                            href="#processo"
+                            class="btn btn-outline"
+                        >
+                            Conheça nosso processo
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOTO HERO -->
+
+                <div class="hero-photo">
+
+                    <div class="photo-pin">
+                        ✦ Feito artesanalmente
+                    </div>
+
+
+                    <img
+                        src="assets/barra de pistache.jpg"
+                        alt="Barra de pistache"
+                    >
+
+
+                    <div class="hero-photo-info">
+
+                        <span>
+                            DESTAQUE DA CASA
+                        </span>
+
+                        <h3>
+                            Barra de Pistache
+                        </h3>
+
+                        <p>
+                            Textura delicada • sabor marcante
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 DESTAQUE
+            ========================== -->
+
+            <section class="featured">
+
+                <div class="featured-title">
+
+                    <span></span>
+
+                    <p>
+                        ✦ Feito artesanalmente
+                    </p>
+
+                    <span></span>
+
+                </div>
+
+
+                <h2>
+
+                    Pequenos detalhes,
+                    grandes momentos.
+
+                </h2>
+
+
+                <p>
+
+                    Chocolates produzidos em pequenos lotes,
+                    com ingredientes selecionados e muito cuidado.
+
+                </p>
+
+            </section>
+
+
+            <!-- =========================
+                 PROCESSO
+            ========================== -->
+
+            <section
+                class="process-section"
+                id="processo"
+            >
+
+                <div class="process-header">
+
+                    <h2>
+
+                        De grão em grão<br>
+
+                        <em>
+                            do nosso processo
+                        </em>
+
+                    </h2>
+
+
+                    <p>
+                        Desde a escolha dos ingredientes até a sua mão!
+                    </p>
+
+                </div>
+
+
+                <div class="process-grid">
+
+
+                    <!-- ETAPA 01 -->
+
+                    <div class="process-step">
+
+                        <span class="step-number">
+                            01
+                        </span>
+
+
+                        <div class="step-icon-box">
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="36"
+                                height="36"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#ffd700"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Seleção dos ingredientes
+                        </h3>
+
+
+                        <p>
+                            Os melhores ingredientes!
+                        </p>
+
+                    </div>
+
+
+                    <!-- ETAPA 02 -->
+
+                    <div class="process-step">
+
+                        <span class="step-number">
+                            02
+                        </span>
+
+
+                        <div class="step-icon-box">
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="36"
+                                height="36"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#ffd700"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Torra e preparo
+                        </h3>
+
+
+                        <p>
+                            Tudo cuidadosamente preparado.
+                        </p>
+
+                    </div>
+
+
+                    <!-- ETAPA 03 -->
+
+                    <div class="process-step">
+
+                        <span class="step-number">
+                            03
+                        </span>
+
+
+                        <div class="step-icon-box">
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="36"
+                                height="36"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#ffd700"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Temperagem
+                        </h3>
+
+
+                        <p>
+                            Técnica e precisão em cada etapa.
+                        </p>
+
+                    </div>
+
+
+                    <!-- ETAPA 04 -->
+
+                    <div class="process-step">
+
+                        <span class="step-number">
+                            04
+                        </span>
+
+
+                        <div class="step-icon-box">
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="36"
+                                height="36"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#ffd700"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Moldagem e recheios
+                        </h3>
+
+
+                        <p>
+                            Sem desperdício!
+                        </p>
+
+                    </div>
+
+
+                    <!-- ETAPA 05 -->
+
+                    <div class="process-step">
+
+                        <span class="step-number">
+                            05
+                        </span>
+
+
+                        <div class="step-icon-box">
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="36"
+                                height="36"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#ffd700"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Embalagens
+                        </h3>
+
+
+                        <p>
+                            Preocupação com cada cliente.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 CARDÁPIO
+            ========================== -->
+
+            <section
+                class="menu-section"
+                id="cardapio"
+            >
+
+                <div class="section-heading">
+
+                    <span class="section-line"></span>
+
+
+                    <h2>
+
+                        Nosso <em>Cardápio</em>
+
+                    </h2>
+
+
+                    <p>
+
+                        Venha conhecer nossa variedade de chocolates
+                        e saborear tudo que sente vontade!
+
+                    </p>
+
+                </div>
+
+
+                <!-- BUSCA -->
+
+                <div class="menu-tools">
+
+                    <div class="search-box">
+
+                        <i data-lucide="search"></i>
+
+
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Buscar chocolate..."
+                            oninput="searchProducts()"
+                        >
+
+                    </div>
+
+
+                    <!-- FILTROS -->
+
+                    <div class="categories">
+
+                        <button
+                            class="category active"
+                            onclick="filterProducts('todos', this)"
+                        >
+                            Todos
+                        </button>
+
+
+                        <button
+                            class="category"
+                            onclick="filterProducts('barras', this)"
+                        >
+                            Barras Artesanais
+                        </button>
+
+
+                        <button
+                            class="category"
+                            onclick="filterProducts('tradicionais', this)"
+                        >
+                            Chocolates Tradicionais
+                        </button>
+
+
+                        <button
+                            class="category"
+                            onclick="filterProducts('trufas', this)"
+                        >
+                            Trufas
+                        </button>
+
+
+                        <button
+                            class="category"
+                            onclick="filterProducts('kits', this)"
+                        >
+                            Kits e Presentes
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUTOS -->
+
+                <div
+                    class="products-grid"
+                    id="productsGrid"
+                ></div>
+
+            </section>
+
+
+            <!-- =========================
+                 DIFERENCIAIS
+            ========================== -->
+
+            <section
+                class="differentials"
+                id="diferenciais"
+            >
+
+                <div class="section-heading">
+
+                    <span class="section-line"></span>
+
+
+                    <h2>
+
+                        Nossos <em>Diferenciais</em>
+
+                    </h2>
+
+                </div>
+
+
+                <div class="differential-grid">
+
+
+                    <div class="differential">
+
+                        <div class="differential-icon">
+
+                            <i data-lucide="leaf"></i>
+
+                        </div>
+
+
+                        <h3>
+                            Ingredientes selecionados
+                        </h3>
+
+
+                        <p>
+
+                            Escolhemos cada ingrediente pensando
+                            no sabor e na qualidade.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="differential">
+
+                        <div class="differential-icon">
+
+                            <i data-lucide="heart"></i>
+
+                        </div>
+
+
+                        <h3>
+                            Feito com carinho
+                        </h3>
+
+
+                        <p>
+
+                            Cada chocolate é preparado
+                            artesanalmente e com atenção aos detalhes.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="differential">
+
+                        <div class="differential-icon">
+
+                            <i data-lucide="users"></i>
+
+                        </div>
+
+
+                        <h3>
+                            Fornecedores locais
+                        </h3>
+
+
+                        <p>
+
+                            Valorizamos pequenos produtores
+                            e ingredientes de qualidade.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="differential">
+
+                        <div class="differential-icon">
+
+                            <i data-lucide="package-check"></i>
+
+                        </div>
+
+
+                        <h3>
+                            Embalagens especiais
+                        </h3>
+
+
+                        <p>
+
+                            Seu pedido chega bonito, protegido
+                            e pronto para presentear.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 SOBRE
+            ========================== -->
+
+            <section
+                class="about-section"
+                id="sobre"
+            >
+
+                <div class="about-image">
+
+                    <img
+                        src="assets/chocolate amargo.jpg"
+                        alt="Chocolate amargo artesanal"
+                    >
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <span class="eyebrow">
+                        SOBRE A DELÍCACAO
+                    </span>
+
+
+                    <h2>
+
+                        Chocolate é mais
+                        do que um doce.
+
+                    </h2>
+
+
+                    <p>
+
+                        Na DelíCacao, acreditamos que chocolate é
+                        muito mais do que um doce: é uma forma de
+                        transformar momentos simples em lembranças
+                        especiais.
+
+                    </p>
+
+
+                    <p>
+
+                        Criamos chocolates artesanais com ingredientes
+                        selecionados, combinando sabor, delicadeza
+                        e criatividade em cada detalhe.
+
+                    </p>
+
+
+                    <p>
+
+                        Nossa missão é proporcionar uma experiência
+                        irresistivelmente doce, do primeiro olhar
+                        à última mordida.
+
+                    </p>
+
+
+                    <a
+                        href="#cardapio"
+                        class="btn btn-light"
+                    >
+                        Conheça nossos chocolates
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 EXPERIÊNCIA
+            ========================== -->
+
+            <section class="experience">
+
+                <div class="experience-content">
+
+                    <span class="eyebrow">
+
+                        UMA EXPERIÊNCIA DELICIOSA
+
+                    </span>
+
+
+                    <h2>
+
+                        Para presentear,
+                        comemorar ou simplesmente
+                        se permitir.
+
+                    </h2>
+
+
+                    <p>
+
+                        Escolha seus sabores favoritos e monte
+                        uma experiência única.
+
+                    </p>
+
+
+                    <a
+                        href="#cardapio"
+                        class="btn btn-light"
+                    >
+                        Explorar cardápio
+                    </a>
+
+                </div>
+
+
+                <div class="experience-image">
+
+                    <img
+                        src="assets/bara de caramelo_salgado.jpg"
+                        alt="Barra de caramelo salgado"
+                    >
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 REDES SOCIAIS
+            ========================== -->
+
+            <section
+                class="social-section"
+                id="redes"
+            >
+
+                <div class="section-heading">
+
+                    <span class="section-line"></span>
+
+
+                    <h2>
+
+                        Nossas <em>Redes Sociais</em>
+
+                    </h2>
+
+
+                    <p>
+
+                        Acompanhe nossas novidades, lançamentos
+                        e chocolates especiais.
+
+                    </p>
+
+                </div>
+
+
+                <div class="social-grid">
+
+
+                    <a
+                        href="#"
+                        class="social-card"
+                    >
+
+                        <i data-lucide="instagram"></i>
+
+
+                        <span>
+                            Instagram
+                        </span>
+
+
+                        <strong>
+                            @delicacao.atelier
+                        </strong>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        class="social-card"
+                    >
+
+                        <i data-lucide="message-circle"></i>
+
+
+                        <span>
+                            WhatsApp
+                        </span>
+
+
+                        <strong>
+                            (11) 99 45687-7854
+                        </strong>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        class="social-card"
+                    >
+
+                        <i data-lucide="facebook"></i>
+
+
+                        <span>
+                            Facebook
+                        </span>
+
+
+                        <strong>
+                            DelíCacao Atelier
+                        </strong>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+
+        <footer class="footer">
+
+
+            <div class="footer-brand">
+
+                <div class="logo">
+
+                    <span class="logo-symbol">
+                        ✦
+                    </span>
+
+                    <span>
+                        DelíCacao
+                    </span>
+
+                </div>
+
+
+                <p>
+                    Uma experiência irresistivelmente doce.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Navegação
+                </h4>
+
+
+                <a href="#sobre">
+                    Sobre nós
+                </a>
+
+
+                <a href="#processo">
+                    Nosso processo
+                </a>
+
+
+                <a href="#cardapio">
+                    Cardápio
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Atendimento
+                </h4>
+
+
+                <p>
+                    Segunda a sábado
+                </p>
+
+
+                <p>
+                    09h às 18h
+                </p>
+
+
+                <p>
+                    contato@delicacao.com
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Redes sociais
+                </h4>
+
+
+                <a href="#">
+                    Instagram
+                </a>
+
+
+                <a href="#">
+                    WhatsApp
+                </a>
+
+
+                <a href="#">
+                    Facebook
+                </a>
+
+            </div>
+
+        </footer>
+
+
+        <div class="copyright">
+
+            <span>
+                © 2026 DelíCacao — Atelier de Chocolates
+            </span>
+
+
+            <span>
+                Feito com carinho 🍫
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     MODAL CARRINHO
+================================================== -->
+
+<div
+    class="modal-overlay"
+    id="cartModal"
+>
+
+    <div class="modal">
+
+
+        <button
+            class="modal-close"
+            onclick="closeCart()"
+            aria-label="Fechar carrinho"
+        >
+            ×
+        </button>
+
+
+        <div class="modal-icon">
+
+            <i data-lucide="shopping-bag"></i>
+
+        </div>
+
+
+        <h2>
+            Meu carrinho
+        </h2>
+
+
+        <div id="cartItems"></div>
+
+
+        <div class="cart-total">
+
+            <span>
+                Total
+            </span>
+
+
+            <strong id="cartTotal">
+                R$ 0,00
+            </strong>
+
+        </div>
+
+
+        <button
+            class="checkout-btn"
+            onclick="checkout()"
+        >
+            Finalizar pedido
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     MODAL LOGIN / CADASTRO
+================================================== -->
+
+<div
+    class="modal-overlay"
+    id="loginModal"
+>
+
+    <div class="modal login-modal">
+
+
+        <!-- FECHAR -->
+
+        <button
+            class="modal-close"
+            onclick="closeLogin()"
+            aria-label="Fechar"
+        >
+            ×
+        </button>
+
+
+        <!-- ==================================================
+             LOGIN
+        ================================================== -->
+
+        <div id="loginForm">
+
+
+            <!-- ÍCONE MAIS BONITO -->
+
+            <div class="modal-icon">
+
+                <i data-lucide="user-round-check"></i>
+
+            </div>
+
+
+            <h2>
+                Minha conta
+            </h2>
+
+
+            <p>
+
+                Entre para acompanhar seus pedidos
+                e salvar seus chocolates favoritos.
+
+            </p>
+
+
+            <form onsubmit="loginUser(event)">
+
+
+                <!-- E-MAIL -->
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Seu e-mail"
+                    class="modal-input"
+                    autocomplete="email"
+                    required
+                >
+
+
+                <!-- SENHA -->
+
+                <div class="password-container">
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Sua senha"
+                        class="modal-input"
+                        autocomplete="current-password"
+                        required
+                    >
+
+
+                    <button
+                        type="button"
+                        class="show-password"
+                        onclick="togglePassword('loginPassword', this)"
+                        aria-label="Mostrar senha"
+                    >
+                        👁
+                    </button>
+
+                </div>
+
+
+                <!-- ENTRAR -->
+
+                <button
+                    type="submit"
+                    class="checkout-btn"
+                >
+                    Entrar
+                </button>
+
+            </form>
+
+
+            <!-- CADASTRO -->
+
+            <p class="login-register">
+
+                Ainda não possui uma conta?
+
+                <button
+                    type="button"
+                    onclick="showRegister()"
+                >
+                    Criar cadastro
+                </button>
+
+            </p>
+
+        </div>
+
+
+        <!-- ==================================================
+             CADASTRO
+        ================================================== -->
+
+        <div
+            id="registerForm"
+            style="display: none;"
+        >
+
+
+            <!-- ÍCONE MAIS BONITO -->
+
+            <div class="modal-icon">
+
+                <i data-lucide="sparkles"></i>
+
+            </div>
+
+
+            <h2>
+                Criar minha conta
+            </h2>
+
+
+            <p>
+
+                Cadastre-se para acompanhar seus
+                pedidos e favoritos.
+
+            </p>
+
+
+            <form onsubmit="registerUser(event)">
+
+
+                <!-- NOME -->
+
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Nome completo"
+                    class="modal-input"
+                    autocomplete="name"
+                    minlength="3"
+                    required
+                >
+
+
+                <!-- E-MAIL -->
+
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Seu e-mail"
+                    class="modal-input"
+                    autocomplete="email"
+                    required
+                >
+
+
+                <!-- SENHA -->
+
+                <div class="password-container">
+
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Crie uma senha"
+                        class="modal-input"
+                        autocomplete="new-password"
+                        minlength="6"
+                        required
+                    >
+
+
+                    <button
+                        type="button"
+                        class="show-password"
+                        onclick="togglePassword('registerPassword', this)"
+                        aria-label="Mostrar senha"
+                    >
+                        👁
+                    </button>
+
+                </div>
+
+
+                <!-- CONFIRMAÇÃO -->
+
+                <input
+                    type="password"
+                    id="registerPasswordConfirm"
+                    placeholder="Confirme sua senha"
+                    class="modal-input"
+                    autocomplete="new-password"
+                    minlength="6"
+                    required
+                >
+
+
+                <!-- AVISO -->
+
+                <small class="password-help">
+
+                    A senha deve possuir pelo menos
+                    6 caracteres.
+
+                </small>
+
+
+                <!-- CADASTRAR -->
+
+                <button
+                    type="submit"
+                    class="checkout-btn"
+                >
+                    Criar minha conta
+                </button>
+
+            </form>
+
+
+            <!-- VOLTAR PARA LOGIN -->
+
+            <p class="login-register">
+
+                Já possui uma conta?
+
+                <button
+                    type="button"
+                    onclick="showLogin()"
+                >
+                    Entrar
+                </button>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     TOAST
+========================== -->
+
+<div
+    class="toast"
+    id="toast"
+>
+    Produto adicionado ao carrinho! 🍫
+</div>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
